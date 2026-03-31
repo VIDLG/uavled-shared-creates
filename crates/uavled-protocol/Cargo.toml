@@ -1,0 +1,14 @@
+[package]
+name = "uavled-protocol"
+version = "0.1.0"
+edition = "2021"
+description = "UAVLED-specific protocol assets and rules"
+
+[lib]
+name = "uavled_protocol"
+path = "src/lib.rs"
+
+[dependencies]
+ble-gatt-core = { path = "../ble-gatt-core" }
+btleplug = "0.11"
+uuid = "1"

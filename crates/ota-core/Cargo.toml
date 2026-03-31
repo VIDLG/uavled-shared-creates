@@ -1,0 +1,15 @@
+[package]
+name = "ota-core"
+version = "0.1.0"
+edition = "2021"
+description = "Reusable OTA transfer mechanics over an existing transport"
+
+[lib]
+name = "ota_core"
+path = "src/lib.rs"
+
+[dependencies]
+btleplug = "0.11"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time"] }
+ble-gatt-core = { path = "../ble-gatt-core" }
+uavled-protocol = { path = "../uavled-protocol" }

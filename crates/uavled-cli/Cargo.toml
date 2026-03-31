@@ -1,0 +1,14 @@
+[package]
+name = "uavled-cli"
+version = "0.1.0"
+edition = "2021"
+description = "Primary CLI adapter for UAVLED"
+
+[lib]
+name = "uavled_cli"
+path = "src/lib.rs"
+
+[dependencies]
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+agent-core = { path = "../agent-core" }

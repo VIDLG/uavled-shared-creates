@@ -1,0 +1,13 @@
+[package]
+name = "ts-js-effect"
+version = "0.1.0"
+edition = "2021"
+description = "Reusable effect processing: TS stripping, source preprocessing, validation, and simulation"
+
+[lib]
+name = "ts_js_effect"
+path = "src/lib.rs"
+
+[dependencies]
+mquickjs-rs = { git = "https://github.com/VIDLG/mquickjs-rs", default-features = true }
+serde_json = "1"

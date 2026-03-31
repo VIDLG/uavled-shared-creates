@@ -1,0 +1,12 @@
+[workspace]
+members = [
+  "crates/ts-js-effect",
+  "crates/ble-gatt-core",
+  "crates/ota-core",
+  "crates/agent-core",
+  "crates/uavled-cli",
+  "crates/uavled-mcp",
+  "crates/uavled-protocol",
+]
+
+resolver = "2"
